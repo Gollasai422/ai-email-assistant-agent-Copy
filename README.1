@@ -1,0 +1,221 @@
+📧 MailMind AI — AI Email Assistant Agent
+
+MailMind AI is an AI-powered email assistant built with Python, Streamlit, LangChain, and Ollama. It helps users generate professional emails, draft replies, categorize incoming emails, and manage email drafts through a simple, interactive web interface.
+
+The project uses a locally running language model, helping users experiment with AI-powered email workflows without requiring a paid AI API key.
+
+✨ Features:-
+
+📝 1. AI Email Generation
+
+Generate professional emails from simple instructions.
+
+Create clear, structured email content.
+
+Review and edit generated emails before saving.
+
+💬 2. Smart Reply Suggestions
+
+Generate replies to existing emails.
+
+Customize reply instructions and tone.
+
+Edit suggested replies before saving them.
+
+🏷️ 3. Email Categorization
+
+Automatically classify email content into three categories:
+
+Work — Professional and workplace-related emails.
+
+Personal — Personal communication.
+
+Urgent — Emails requiring urgent attention.
+
+📂 4. Draft Management
+
+Review generated email drafts.
+
+Edit email subjects and message bodies.
+
+Save drafts for later review.
+
+View draft history during the current application session.
+
+🎨 5. Interactive Web Interface
+
+Built with Streamlit.
+
+Dashboard with navigation and summary metrics.
+
+Custom styling and a modern layout.
+
+Input validation and error handling for AI operations.
+
+🛠️ Technologies Used:-
+
+Technology
+
+Purpose
+
+Python
+
+Core application logic
+
+Streamlit
+
+Interactive web interface
+
+LangChain
+
+Language model integration
+
+Ollama
+
+Local AI model runtime
+
+Qwen 2.5 (3B)
+
+Email generation and categorization
+
+Git and GitHub
+
+Version control and project hosting
+
+📁 Project Structure:-
+
+ai-email-assistant-agent/
+│
+├── app.py              # Streamlit web application
+├── agent.py            # AI assistant logic
+├── prompts.py          # Prompts for email tasks
+├── test_agent.py       # Agent testing
+├── test_ai.py          # AI connection testing
+├── .gitignore          # Files excluded from Git
+└── README.md           # Project documentation
+
+⚙️ Prerequisites:-
+
+Before running the application, install:
+
+Python
+
+Git
+
+Ollama
+
+The Qwen 2.5 3B model
+
+Download Ollama from https://ollama.com.
+
+🚀 Installation and Setup:-
+
+1. Clone the repository
+
+git clone https://github.com/Gollasai422/ai-email-assistant-agent-Copy.git
+
+2. Navigate to the project directory
+
+cd ai-email-assistant-agent-Copy
+
+3. Create a virtual environment
+
+Windows:
+
+python -m venv .venv
+
+Activate it:
+
+.\.venv\Scripts\Activate.ps1
+
+4. Install the required Python packages
+
+python -m pip install streamlit langchain-ollama
+
+5. Download the AI model
+
+Make sure Ollama is installed and running, then execute:
+
+ollama pull qwen2.5:3b
+
+6. Run the application
+
+From the project directory, run:
+
+python -m streamlit run app.py
+
+Streamlit will provide a local URL, usually:
+
+http://localhost:8501
+
+Open that URL in your browser to use MailMind AI.
+
+📖 How to Use:-
+
+Open the MailMind AI web application.
+
+Select Generate Email to create an email from your instructions.
+
+Review and edit the generated subject and body.
+
+Save the draft if you want to keep it.
+
+Select Suggest Reply to generate a response to an existing email.
+
+Select Categorize Email to classify an email as Work, Personal, or Urgent.
+
+Open Draft History to review drafts saved during the current session.
+
+Note: This application prepares and manages drafts; it does not send emails to recipients. Draft history in the current implementation is session-based and is not guaranteed to persist after the session ends.
+
+🔒 Privacy and Security:-
+
+The language model runs locally through Ollama.
+
+No paid AI API key is required for the configured local model.
+
+Keep virtual environments, local databases, secrets, and unnecessary generated files out of version control.
+
+Do not commit passwords, tokens, or other confidential information.
+
+🎯 Project Objectives:-
+
+This project demonstrates practical applications of:
+
+Generative AI for everyday productivity.
+
+Prompt engineering for email workflows.
+
+Local language model integration.
+
+Building interactive applications with Streamlit.
+
+Organizing Python code into reusable modules.
+
+Version control and project documentation with Git and GitHub.
+
+🔮 Future Improvements:-
+
+Potential enhancements include:
+
+Persistent draft storage using SQLite.
+
+Gmail integration for reading and saving real email drafts.
+
+Email tone and formality controls.
+
+Draft search, filtering, and sorting.
+
+Email summarization and priority detection.
+
+Automated testing and deployment.
+
+👨‍💻 Author:-
+
+Sai
+
+GitHub: @Gollasai422
+
+📄 License:-
+
+No license has been specified yet. Add an appropriate license before permitting others to reuse, modify, or distribute this project.
